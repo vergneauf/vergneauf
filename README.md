@@ -1,12 +1,9 @@
-
 # Hi, I'm Florian
 
 ### Senior Data & AI Engineer | Cloud & AI Architecture
 
 Building reliable data platforms and intelligent systems,
 from architecture to production.
-
----
 
 ## About me
 
@@ -61,20 +58,6 @@ AI engineering and distributed systems:
 - LLM evaluation, reliability and observability
 - Production-grade AI infrastructure
 - Scalable and cost-efficient data platforms
-
-## Projects
-
-This GitHub is a space for personal engineering projects,
-technical experiments and architecture explorations.
-
-My goal is to share practical implementations, document
-architectural decisions and explore the trade-offs involved
-in building modern Data & AI systems.
-
-## Engineering mindset
-
-> Production is not the final step of engineering.
-> It is a design constraint from day one.
 
 I value simplicity, automation, reproducibility,
 observability and pragmatic architectural decisions.
