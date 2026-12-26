@@ -1,6 +1,6 @@
 # Hi, I'm Florian
 
-### Senior Data & AI Engineer | Cloud & AI Architecture
+### Senior Data & AI Engineer
 
 Building reliable data platforms and intelligent systems,
 from architecture to production.
