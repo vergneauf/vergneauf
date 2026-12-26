@@ -7,7 +7,7 @@ from architecture to production.
 
 ## About me
 
-I'm a Senior Data & AI Engineer with 6+ years of experience
+I'm a Senior Data & AI Engineer with 7+ years of experience
 designing, building and operating cloud-native data platforms
 and generative AI solutions.
 
